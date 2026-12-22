@@ -59,6 +59,7 @@
 ### Post-training OR Fine-tuning
 | Title                                                                                             | Authors       | Venue/Date       | Paper Link                                   | Code                                         |
 |---------------------------------------------------------------------------------------------------|---------------|------------------|----------------------------------------------|----------------------------------------------|
+| Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model | Aw *et al.* | Arxiv 2026 (Oct) | [paper](https://arxiv.org/abs/2610.32177) | [GitHub](https://github.com/neuroailab/psi-0.6) |
 | Map2Thought: Explicit 3D Spatial Reasoning via Metric Cognitive Maps | Gao *et al.* | Arxiv 2026 (Jan) | [paper](https://arxiv.org/pdf/2601.11442) | / |
 | Thinking with Blueprints: Assisting Vision-Language Models in Spatial Reasoning via Structured Object Representation | Ma *et al.* | Arxiv 2026 (Jan) | [paper](https://arxiv.org/pdf/2601.01984) | / |
 | Think3D: Thinking with Space for Spatial Reasoning | Zhang *et al.* | Arxiv 2026 (Jan) | [paper](https://arxiv.org/pdf/2601.13029) | [code](https://github.com/zhangzaibin/spagent) |
